@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "bicycle-ai",
+  "description": "Explore your Bicycle data and answer business questions through Bicycle Studio query tools.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Bicycle AI",
+    "url": "https://bicycle.ai"
+  },
+  "homepage": "https://app.bicycle.ai",
+  "repository": "https://github.com/BicycleAI/bicycle-copilot-plugin",
+  "license": "MIT",
+  "keywords": [
+    "analytics",
+    "business-intelligence",
+    "bicycle"
+  ]
+}
